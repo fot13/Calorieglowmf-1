@@ -1,0 +1,5 @@
+{
+  "name": "CaloriGlow",
+  "description": "A Gen Z friendly, AI-powered meal analyzer that estimates calories and macros from photos using Gemini.",
+  "requestFramePermissions": []
+}
